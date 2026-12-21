@@ -16,7 +16,7 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 # 📻 Günlük 73 — 2026-12-21
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-21 18:11 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-21 18:44 UTC
 
 ## ☀️ Uzay Havası
 
@@ -27,8 +27,8 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 | Planetary K-index | 1.67 |
 | X-ray (flare) | B1.8 |
 | Sunspot sayısı | 36 |
-| Güneş rüzgârı | 369.0 km/s |
-| IMF Bz | -3.3 nT |
+| Güneş rüzgârı | 369.1 km/s |
+| IMF Bz | -0.1 nT |
 | Jeomanyetik alan | VR QUIET |
 | Sinyal gürültüsü | S0-S1 |
 
@@ -64,7 +64,7 @@ _hamqsl.com / N0NBH tahmini_
 - SFI 82 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
 - K-index 1.67 — jeomanyetik alan sakin; bantlar dengeli seyreder.
 
-<sub>hamqsl.com güncellemesi: 21 Dec 2026 1811 GMT</sub>
+<sub>hamqsl.com güncellemesi: 21 Dec 2026 1844 GMT</sub>
 
 ---
 
