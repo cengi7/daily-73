@@ -1,0 +1,41 @@
+name: Daily 73 log
+
+on:
+  schedule:
+    # 06:23 UTC = 09:23 Turkiye saati (UTC+3). UTC gunu ile ayni gune dusmek icin erken saat.
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-73
+  cancel-in-progress: false
+
+jobs:
+  log:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate today's log
+        run: python scripts/generate.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "Cengiz KAYA (TA1WSW)"
+          git config user.email "45468092+cengi7@users.noreply.github.com"
+          git add README.md logs
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok, commit atilmadi."
+          else
+            git commit -m "log: $(date -u +%F) uzay havasi ve bant durumlari"
+            git push
+          fi
