@@ -4,6 +4,8 @@ on:
   schedule:
     # 06:23 UTC = 09:23 Turkiye saati (UTC+3). UTC gunu ile ayni gune dusmek icin erken saat.
     - cron: "23 6 * * *"
+    # Backup trigger: if GitHub delays/drops the morning slot, the no-op run is idempotent
+    - cron: "17 12 * * *"
   workflow_dispatch:
 
 permissions:
