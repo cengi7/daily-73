@@ -16,7 +16,7 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 # 📻 Günlük 73 — 2026-12-23
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-23 14:05 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-23 19:00 UTC
 
 ## ☀️ Uzay Havası
 
@@ -24,13 +24,13 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 |---|---|
 | Solar Flux (SFI) | **87** |
 | Planetary A-index | 3 |
-| Planetary K-index | 1.67 |
-| X-ray (flare) | B2.0 |
+| Planetary K-index | 4.67 |
+| X-ray (flare) | B2.6 |
 | Sunspot sayısı | 16 |
-| Güneş rüzgârı | 367.9 km/s |
-| IMF Bz | 1.0 nT |
-| Jeomanyetik alan | VR QUIET |
-| Sinyal gürültüsü | S0-S1 |
+| Güneş rüzgârı | 437.6 km/s |
+| IMF Bz | 10.7 nT |
+| Jeomanyetik alan | ACTIVE |
+| Sinyal gürültüsü | S3-S4 |
 
 ## 📶 HF Bant Durumları
 
@@ -38,7 +38,7 @@ _hamqsl.com / N0NBH tahmini_
 
 | Bant | Gündüz | Gece |
 |---|---|---|
-| 80m-40m | Orta | İyi |
+| 80m-40m | Zayıf | Orta |
 | 30m-20m | Orta | Orta |
 | 17m-15m | Zayıf | Zayıf |
 | 12m-10m | Zayıf | Zayıf |
@@ -53,17 +53,18 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 📝 NOAA / WWV Özeti
 
-- No space weather storms were observed for the past 24 hours.
-- No space weather storms are predicted for the next 24 hours.
+- Geomagnetic storms reaching the G1 level occurred.
+- Space weather for the next 24 hours is predicted to be minor.
+- Geomagnetic storms reaching the G1 level are expected.
 
-<sub>WWV rapor zamanı: 2026 Dec 23 1205 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 23 1810 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
 - SFI 87 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
-- K-index 1.67 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+- K-index 4.67 — aktif koşullar; polar yollar ve yüksek bantlarda dalgalanma olabilir.
 
-<sub>hamqsl.com güncellemesi: 23 Dec 2026 1405 GMT</sub>
+<sub>hamqsl.com güncellemesi: 23 Dec 2026 1900 GMT</sub>
 
 ---
 
