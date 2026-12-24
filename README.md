@@ -16,21 +16,21 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 # 📻 Günlük 73 — 2026-12-24
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-24 14:07 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-24 18:45 UTC
 
 ## ☀️ Uzay Havası
 
 | Ölçüm | Değer |
 |---|---|
 | Solar Flux (SFI) | **88** |
-| Planetary A-index | 17 |
-| Planetary K-index | 4.00 |
+| Planetary A-index | 16 |
+| Planetary K-index | 5.33 |
 | X-ray (flare) | B2.2 |
 | Sunspot sayısı | 25 |
-| Güneş rüzgârı | 599.5 km/s |
-| IMF Bz | 4.1 nT |
-| Jeomanyetik alan | ACTIVE |
-| Sinyal gürültüsü | S3-S4 |
+| Güneş rüzgârı | 627.3 km/s |
+| IMF Bz | 0.1 nT |
+| Jeomanyetik alan | MIN STRM |
+| Sinyal gürültüsü | S4-S6 |
 
 ## 📶 HF Bant Durumları
 
@@ -38,8 +38,8 @@ _hamqsl.com / N0NBH tahmini_
 
 | Bant | Gündüz | Gece |
 |---|---|---|
-| 80m-40m | Zayıf | Orta |
-| 30m-20m | Orta | Orta |
+| 80m-40m | Zayıf | Zayıf |
+| 30m-20m | Zayıf | Zayıf |
 | 17m-15m | Zayıf | Zayıf |
 | 12m-10m | Zayıf | Zayıf |
 
@@ -54,17 +54,17 @@ _hamqsl.com / N0NBH tahmini_
 ## 📝 NOAA / WWV Özeti
 
 - Geomagnetic storms reaching the G2 level occurred.
-- Space weather for the next 24 hours is predicted to be minor.
-- Geomagnetic storms reaching the G1 level are expected.
+- Space weather for the next 24 hours is predicted to be moderate.
+- Geomagnetic storms reaching the G2 level are expected.
 
-<sub>WWV rapor zamanı: 2026 Dec 24 1205 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 24 1815 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
 - SFI 88 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
-- K-index 4 — aktif koşullar; polar yollar ve yüksek bantlarda dalgalanma olabilir.
+- K-index 5.33 — jeomanyetik fırtına; yüksek enlemlerde HF bozulması, aurora VHF ihtimali.
 
-<sub>hamqsl.com güncellemesi: 24 Dec 2026 1407 GMT</sub>
+<sub>hamqsl.com güncellemesi: 24 Dec 2026 1844 GMT</sub>
 
 ---
 
