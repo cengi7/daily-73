@@ -12,23 +12,23 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 ---
 
-## 🗓️ Son Rapor — 2026-12-23
+## 🗓️ Son Rapor — 2026-12-24
 
-# 📻 Günlük 73 — 2026-12-23
+# 📻 Günlük 73 — 2026-12-24
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-23 19:00 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-24 14:07 UTC
 
 ## ☀️ Uzay Havası
 
 | Ölçüm | Değer |
 |---|---|
-| Solar Flux (SFI) | **87** |
-| Planetary A-index | 3 |
-| Planetary K-index | 4.67 |
-| X-ray (flare) | B2.6 |
-| Sunspot sayısı | 16 |
-| Güneş rüzgârı | 437.6 km/s |
-| IMF Bz | 10.7 nT |
+| Solar Flux (SFI) | **88** |
+| Planetary A-index | 17 |
+| Planetary K-index | 4.00 |
+| X-ray (flare) | B2.2 |
+| Sunspot sayısı | 25 |
+| Güneş rüzgârı | 599.5 km/s |
+| IMF Bz | 4.1 nT |
 | Jeomanyetik alan | ACTIVE |
 | Sinyal gürültüsü | S3-S4 |
 
@@ -53,18 +53,18 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 📝 NOAA / WWV Özeti
 
-- Geomagnetic storms reaching the G1 level occurred.
+- Geomagnetic storms reaching the G2 level occurred.
 - Space weather for the next 24 hours is predicted to be minor.
 - Geomagnetic storms reaching the G1 level are expected.
 
-<sub>WWV rapor zamanı: 2026 Dec 23 1810 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 24 1205 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
-- SFI 87 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
-- K-index 4.67 — aktif koşullar; polar yollar ve yüksek bantlarda dalgalanma olabilir.
+- SFI 88 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
+- K-index 4 — aktif koşullar; polar yollar ve yüksek bantlarda dalgalanma olabilir.
 
-<sub>hamqsl.com güncellemesi: 23 Dec 2026 1900 GMT</sub>
+<sub>hamqsl.com güncellemesi: 24 Dec 2026 1407 GMT</sub>
 
 ---
 
@@ -75,6 +75,7 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 🗂️ Arşiv (son 21 gün)
 
+- [2026-12-24](logs/2026-12-24.md)
 - [2026-12-23](logs/2026-12-23.md)
 - [2026-12-22](logs/2026-12-22.md)
 - [2026-12-21](logs/2026-12-21.md)
