@@ -12,25 +12,25 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 ---
 
-## 🗓️ Son Rapor — 2026-12-24
+## 🗓️ Son Rapor — 2026-12-25
 
-# 📻 Günlük 73 — 2026-12-24
+# 📻 Günlük 73 — 2026-12-25
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-24 18:45 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-25 14:05 UTC
 
 ## ☀️ Uzay Havası
 
 | Ölçüm | Değer |
 |---|---|
-| Solar Flux (SFI) | **88** |
-| Planetary A-index | 16 |
-| Planetary K-index | 5.33 |
-| X-ray (flare) | B2.2 |
-| Sunspot sayısı | 25 |
-| Güneş rüzgârı | 627.3 km/s |
-| IMF Bz | 0.1 nT |
-| Jeomanyetik alan | MIN STRM |
-| Sinyal gürültüsü | S4-S6 |
+| Solar Flux (SFI) | **92** |
+| Planetary A-index | 44 |
+| Planetary K-index | 2.33 |
+| X-ray (flare) | B3.4 |
+| Sunspot sayısı | 26 |
+| Güneş rüzgârı | 608.1 km/s |
+| IMF Bz | -1.3 nT |
+| Jeomanyetik alan | QUIET |
+| Sinyal gürültüsü | S1-S2 |
 
 ## 📶 HF Bant Durumları
 
@@ -38,9 +38,9 @@ _hamqsl.com / N0NBH tahmini_
 
 | Bant | Gündüz | Gece |
 |---|---|---|
-| 80m-40m | Zayıf | Zayıf |
-| 30m-20m | Zayıf | Zayıf |
-| 17m-15m | Zayıf | Zayıf |
+| 80m-40m | Orta | İyi |
+| 30m-20m | İyi | İyi |
+| 17m-15m | Orta | Orta |
 | 12m-10m | Zayıf | Zayıf |
 
 ## 📡 VHF Koşulları
@@ -54,17 +54,17 @@ _hamqsl.com / N0NBH tahmini_
 ## 📝 NOAA / WWV Özeti
 
 - Geomagnetic storms reaching the G2 level occurred.
-- Space weather for the next 24 hours is predicted to be moderate.
-- Geomagnetic storms reaching the G2 level are expected.
+- Space weather for the next 24 hours is predicted to be minor.
+- Geomagnetic storms reaching the G1 level are likely.
 
-<sub>WWV rapor zamanı: 2026 Dec 24 1815 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 25 1205 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
-- SFI 88 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
-- K-index 5.33 — jeomanyetik fırtına; yüksek enlemlerde HF bozulması, aurora VHF ihtimali.
+- SFI 92 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
+- K-index 2.33 — jeomanyetik alan sakin; bantlar dengeli seyreder.
 
-<sub>hamqsl.com güncellemesi: 24 Dec 2026 1844 GMT</sub>
+<sub>hamqsl.com güncellemesi: 25 Dec 2026 1404 GMT</sub>
 
 ---
 
@@ -75,6 +75,7 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 🗂️ Arşiv (son 21 gün)
 
+- [2026-12-25](logs/2026-12-25.md)
 - [2026-12-24](logs/2026-12-24.md)
 - [2026-12-23](logs/2026-12-23.md)
 - [2026-12-22](logs/2026-12-22.md)
