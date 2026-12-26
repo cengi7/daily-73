@@ -16,7 +16,7 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 # 📻 Günlük 73 — 2026-12-26
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-26 13:29 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-26 17:41 UTC
 
 ## ☀️ Uzay Havası
 
@@ -24,19 +24,46 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 |---|---|
 | Solar Flux (SFI) | **96** |
 | Planetary A-index | 14 |
-| Planetary K-index | 1.00 |
+| Planetary K-index | 0.67 |
+| X-ray (flare) | B5.6 |
+| Sunspot sayısı | 49 |
+| Güneş rüzgârı | 425.3 km/s |
+| IMF Bz | -2.6 nT |
+| Jeomanyetik alan | INACTIVE |
+| Sinyal gürültüsü | S0-S1 |
+
+## 📶 HF Bant Durumları
+
+_hamqsl.com / N0NBH tahmini_
+
+| Bant | Gündüz | Gece |
+|---|---|---|
+| 80m-40m | İyi | İyi |
+| 30m-20m | İyi | İyi |
+| 17m-15m | Orta | Orta |
+| 12m-10m | Zayıf | Zayıf |
+
+## 📡 VHF Koşulları
+
+- **VHF Aurora** (northern hemi): Bant kapalı
+- **E-Skip (Sporadik E)** (europe): Bant kapalı
+- **E-Skip (Sporadik E)** (north america): Bant kapalı
+- **E-Skip (Sporadik E)** (europe 6m): Bant kapalı
+- **E-Skip (Sporadik E)** (europe 4m): Bant kapalı
 
 ## 📝 NOAA / WWV Özeti
 
 - No space weather storms were observed for the past 24 hours.
 - No space weather storms are predicted for the next 24 hours.
 
-<sub>WWV rapor zamanı: 2026 Dec 26 1220 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 26 1505 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
 - SFI 96 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
-- K-index 1 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+- K-index 0.67 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+
+<sub>hamqsl.com güncellemesi: 26 Dec 2026 1740 GMT</sub>
 
 ---
 
