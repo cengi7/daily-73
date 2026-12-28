@@ -12,25 +12,25 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 ---
 
-## 🗓️ Son Rapor — 2026-12-27
+## 🗓️ Son Rapor — 2026-12-28
 
-# 📻 Günlük 73 — 2026-12-27
+# 📻 Günlük 73 — 2026-12-28
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-27 18:05 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-28 16:58 UTC
 
 ## ☀️ Uzay Havası
 
 | Ölçüm | Değer |
 |---|---|
-| Solar Flux (SFI) | **92** |
+| Solar Flux (SFI) | **103** |
 | Planetary A-index | 5 |
-| Planetary K-index | 1.00 |
-| X-ray (flare) | B4.3 |
-| Sunspot sayısı | 51 |
-| Güneş rüzgârı | 393.8 km/s |
-| IMF Bz | -1.0 nT |
-| Jeomanyetik alan | VR QUIET |
-| Sinyal gürültüsü | S0-S1 |
+| Planetary K-index | 2.00 |
+| X-ray (flare) | B3.9 |
+| Sunspot sayısı | 61 |
+| Güneş rüzgârı | 399.1 km/s |
+| IMF Bz | -1.2 nT |
+| Jeomanyetik alan | QUIET |
+| Sinyal gürültüsü | S1-S2 |
 
 ## 📶 HF Bant Durumları
 
@@ -56,14 +56,14 @@ _hamqsl.com / N0NBH tahmini_
 - No space weather storms were observed for the past 24 hours.
 - No space weather storms are predicted for the next 24 hours.
 
-<sub>WWV rapor zamanı: 2026 Dec 27 1505 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 28 1505 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
-- SFI 92 — düşük aktivite; daha çok 40/80 m ve gece bantları öne çıkar.
-- K-index 1 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+- SFI 103 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
+- K-index 2 — jeomanyetik alan sakin; bantlar dengeli seyreder.
 
-<sub>hamqsl.com güncellemesi: 27 Dec 2026 1805 GMT</sub>
+<sub>hamqsl.com güncellemesi: 28 Dec 2026 1658 GMT</sub>
 
 ---
 
@@ -74,6 +74,7 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 🗂️ Arşiv (son 21 gün)
 
+- [2026-12-28](logs/2026-12-28.md)
 - [2026-12-27](logs/2026-12-27.md)
 - [2026-12-26](logs/2026-12-26.md)
 - [2026-12-25](logs/2026-12-25.md)
