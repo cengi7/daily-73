@@ -12,25 +12,25 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 ---
 
-## 🗓️ Son Rapor — 2026-12-29
+## 🗓️ Son Rapor — 2026-12-30
 
-# 📻 Günlük 73 — 2026-12-29
+# 📻 Günlük 73 — 2026-12-30
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-29 19:59 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-30 14:33 UTC
 
 ## ☀️ Uzay Havası
 
 | Ölçüm | Değer |
 |---|---|
-| Solar Flux (SFI) | **105** |
-| Planetary A-index | 6 |
-| Planetary K-index | 3.00 |
-| X-ray (flare) | B5.1 |
-| Sunspot sayısı | 86 |
-| Güneş rüzgârı | 640.1 km/s |
-| IMF Bz | 3.1 nT |
-| Jeomanyetik alan | UNSETTLD |
-| Sinyal gürültüsü | S2-S3 |
+| Solar Flux (SFI) | **111** |
+| Planetary A-index | 16 |
+| Planetary K-index | 4.00 |
+| X-ray (flare) | B8.0 |
+| Sunspot sayısı | 83 |
+| Güneş rüzgârı | 684.4 km/s |
+| IMF Bz | 1.1 nT |
+| Jeomanyetik alan | ACTIVE |
+| Sinyal gürültüsü | S3-S4 |
 
 ## 📶 HF Bant Durumları
 
@@ -39,7 +39,7 @@ _hamqsl.com / N0NBH tahmini_
 | Bant | Gündüz | Gece |
 |---|---|---|
 | 80m-40m | Zayıf | Orta |
-| 30m-20m | İyi | İyi |
+| 30m-20m | Orta | Orta |
 | 17m-15m | Orta | Orta |
 | 12m-10m | Zayıf | Zayıf |
 
@@ -56,14 +56,14 @@ _hamqsl.com / N0NBH tahmini_
 - No space weather storms were observed for the past 24 hours.
 - No space weather storms are predicted for the next 24 hours.
 
-<sub>WWV rapor zamanı: 2026 Dec 29 1805 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 30 1215 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
-- SFI 105 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
-- K-index 3 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+- SFI 111 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
+- K-index 4 — aktif koşullar; polar yollar ve yüksek bantlarda dalgalanma olabilir.
 
-<sub>hamqsl.com güncellemesi: 29 Dec 2026 1959 GMT</sub>
+<sub>hamqsl.com güncellemesi: 30 Dec 2026 1433 GMT</sub>
 
 ---
 
@@ -74,6 +74,7 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 🗂️ Arşiv (son 21 gün)
 
+- [2026-12-30](logs/2026-12-30.md)
 - [2026-12-29](logs/2026-12-29.md)
 - [2026-12-28](logs/2026-12-28.md)
 - [2026-12-27](logs/2026-12-27.md)
