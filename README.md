@@ -16,7 +16,7 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 # 📻 Günlük 73 — 2026-12-31
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-31 14:45 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-31 19:52 UTC
 
 ## ☀️ Uzay Havası
 
@@ -25,10 +25,10 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 | Solar Flux (SFI) | **111** |
 | Planetary A-index | 20 |
 | Planetary K-index | 3.67 |
-| X-ray (flare) | B5.7 |
-| Sunspot sayısı | 87 |
-| Güneş rüzgârı | 610.7 km/s |
-| IMF Bz | -4.4 nT |
+| X-ray (flare) | B9.3 |
+| Sunspot sayısı | 74 |
+| Güneş rüzgârı | 631.7 km/s |
+| IMF Bz | -0.1 nT |
 | Jeomanyetik alan | UNSETTLD |
 | Sinyal gürültüsü | S2-S3 |
 
@@ -55,16 +55,16 @@ _hamqsl.com / N0NBH tahmini_
 
 - No space weather storms were observed for the past 24 hours.
 - Space weather for the next 24 hours is predicted to be minor.
-- Geomagnetic storms reaching the G1 level are likely.
+- Geomagnetic storms reaching the G1 level are expected.
 
-<sub>WWV rapor zamanı: 2026 Dec 31 1210 UTC</sub>
+<sub>WWV rapor zamanı: 2026 Dec 31 1810 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
 - SFI 111 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
 - K-index 3.67 — jeomanyetik alan sakin; bantlar dengeli seyreder.
 
-<sub>hamqsl.com güncellemesi: 31 Dec 2026 1445 GMT</sub>
+<sub>hamqsl.com güncellemesi: 31 Dec 2026 1952 GMT</sub>
 
 ---
 
