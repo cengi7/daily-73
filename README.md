@@ -16,7 +16,7 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 # 📻 Günlük 73 — 2027-01-01
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2027-01-01 15:11 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2027-01-01 19:53 UTC
 
 ## ☀️ Uzay Havası
 
@@ -24,13 +24,13 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 |---|---|
 | Solar Flux (SFI) | **113** |
 | Planetary A-index | 16 |
-| Planetary K-index | 2.00 |
-| X-ray (flare) | C2.7 |
+| Planetary K-index | 3.33 |
+| X-ray (flare) | C3.4 |
 | Sunspot sayısı | 85 |
-| Güneş rüzgârı | 556.7 km/s |
-| IMF Bz | -1.6 nT |
-| Jeomanyetik alan | QUIET |
-| Sinyal gürültüsü | S1-S2 |
+| Güneş rüzgârı | 607.3 km/s |
+| IMF Bz | -4.5 nT |
+| Jeomanyetik alan | UNSETTLD |
+| Sinyal gürültüsü | S2-S3 |
 
 ## 📶 HF Bant Durumları
 
@@ -38,7 +38,7 @@ _hamqsl.com / N0NBH tahmini_
 
 | Bant | Gündüz | Gece |
 |---|---|---|
-| 80m-40m | Orta | İyi |
+| 80m-40m | Zayıf | Orta |
 | 30m-20m | İyi | İyi |
 | 17m-15m | Orta | Orta |
 | 12m-10m | Zayıf | Zayıf |
@@ -57,14 +57,14 @@ _hamqsl.com / N0NBH tahmini_
 - Space weather for the next 24 hours is predicted to be minor.
 - Geomagnetic storms reaching the G1 level are likely.
 
-<sub>WWV rapor zamanı: 2027 Jan 01 1505 UTC</sub>
+<sub>WWV rapor zamanı: 2027 Jan 01 1805 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
 - SFI 113 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
-- K-index 2 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+- K-index 3.33 — jeomanyetik alan sakin; bantlar dengeli seyreder.
 
-<sub>hamqsl.com güncellemesi: 01 Jan 2027 1511 GMT</sub>
+<sub>hamqsl.com güncellemesi: 01 Jan 2027 1953 GMT</sub>
 
 ---
 
