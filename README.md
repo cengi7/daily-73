@@ -12,25 +12,25 @@ koşullarını derler; `logs/` altına tarihli bir Markdown dosyası olarak ekle
 
 ---
 
-## 🗓️ Son Rapor — 2026-12-31
+## 🗓️ Son Rapor — 2027-01-01
 
-# 📻 Günlük 73 — 2026-12-31
+# 📻 Günlük 73 — 2027-01-01
 
-> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2026-12-31 19:52 UTC
+> Otomatik günlük: NOAA SWPC (WWV) ve hamqsl.com (N0NBH) verilerinden `scripts/generate.py` ile üretildi · 2027-01-01 15:11 UTC
 
 ## ☀️ Uzay Havası
 
 | Ölçüm | Değer |
 |---|---|
-| Solar Flux (SFI) | **111** |
-| Planetary A-index | 20 |
-| Planetary K-index | 3.67 |
-| X-ray (flare) | B9.3 |
-| Sunspot sayısı | 74 |
-| Güneş rüzgârı | 631.7 km/s |
-| IMF Bz | -0.1 nT |
-| Jeomanyetik alan | UNSETTLD |
-| Sinyal gürültüsü | S2-S3 |
+| Solar Flux (SFI) | **113** |
+| Planetary A-index | 16 |
+| Planetary K-index | 2.00 |
+| X-ray (flare) | C2.7 |
+| Sunspot sayısı | 85 |
+| Güneş rüzgârı | 556.7 km/s |
+| IMF Bz | -1.6 nT |
+| Jeomanyetik alan | QUIET |
+| Sinyal gürültüsü | S1-S2 |
 
 ## 📶 HF Bant Durumları
 
@@ -38,7 +38,7 @@ _hamqsl.com / N0NBH tahmini_
 
 | Bant | Gündüz | Gece |
 |---|---|---|
-| 80m-40m | Zayıf | Orta |
+| 80m-40m | Orta | İyi |
 | 30m-20m | İyi | İyi |
 | 17m-15m | Orta | Orta |
 | 12m-10m | Zayıf | Zayıf |
@@ -55,16 +55,16 @@ _hamqsl.com / N0NBH tahmini_
 
 - No space weather storms were observed for the past 24 hours.
 - Space weather for the next 24 hours is predicted to be minor.
-- Geomagnetic storms reaching the G1 level are expected.
+- Geomagnetic storms reaching the G1 level are likely.
 
-<sub>WWV rapor zamanı: 2026 Dec 31 1810 UTC</sub>
+<sub>WWV rapor zamanı: 2027 Jan 01 1505 UTC</sub>
 
 ## 🎯 Kısa Yorum
 
-- SFI 111 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
-- K-index 3.67 — jeomanyetik alan sakin; bantlar dengeli seyreder.
+- SFI 113 — orta seviye; 20 m gündüz, 40 m gece için makul koşullar.
+- K-index 2 — jeomanyetik alan sakin; bantlar dengeli seyreder.
 
-<sub>hamqsl.com güncellemesi: 31 Dec 2026 1952 GMT</sub>
+<sub>hamqsl.com güncellemesi: 01 Jan 2027 1511 GMT</sub>
 
 ---
 
@@ -75,6 +75,7 @@ _hamqsl.com / N0NBH tahmini_
 
 ## 🗂️ Arşiv (son 21 gün)
 
+- [2027-01-01](logs/2027-01-01.md)
 - [2026-12-31](logs/2026-12-31.md)
 - [2026-12-30](logs/2026-12-30.md)
 - [2026-12-29](logs/2026-12-29.md)
